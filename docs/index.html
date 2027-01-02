@@ -1177,10 +1177,10 @@ $("fontSize").addEventListener("input",e=>{document.documentElement.style.setPro
 $("motionButton").addEventListener("click",()=>{motionReduced=!motionReduced;document.body.classList.toggle("motion-reduced",motionReduced);$("motionButton").textContent=motionReduced?"Animasyonları aç":"Animasyonları azalt";});
 window.addEventListener("scroll",()=>{const max=document.documentElement.scrollHeight-innerHeight;$("progress").style.width=(max>0?Math.min(100,scrollY/max*100):0)+"%";},{passive:true});
 
-setTrack(0,false);
+setTrack(1,false);
 })();
 
-\nconst yesButton=$("proposalYes");
+const yesButton=$("proposalYes");
 const noButton=$("proposalNo");
 yesButton?.addEventListener("click",()=>{
   $("proposalReply").textContent="Cevabın beni çok mutlu etti. 🤍";
