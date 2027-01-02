@@ -1,11 +1,12 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="tr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#fff0f5">
-<meta name="description" content="Şevval için hazırlanmış, anılarla ve sürprizlerle dolu küçük bir evren.">
-<title>Bizim Hikâyemiz 🤍</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#fff0f5" name="theme-color"/>
+<meta content="Elif için hazırlanmış, anılarla ve sürprizlerle dolu küçük bir evren." name="description"/>
+<title>Elif’e Bir Özür 🤍</title>
 <style>
 :root {
   --ink: #493247;
@@ -696,207 +697,204 @@ footer { text-align:center; padding:35px 16px 55px; color:#987b8e; }
 <body>
 <div class="progress" id="progress"></div>
 <div class="login-screen" id="loginScreen">
-  <div class="login-card">
-    <div class="eyebrow">Sana ait küçük bir evren</div>
-    <div style="font-size:3rem;margin:12px">🤍</div>
-    <h1 style="font-size:clamp(2rem,8vw,3.5rem)">Bizim Hikâyemiz</h1>
-    <p>Şevval, senin için hazırlanmış küçük bir sürpriz var. İçeri girmek için minicik bir ipucu…</p>
-    <div class="login-hint">🎂 Küçük bilgi: Bu özel evrenin sahibinin doğum yılı, girişin anahtarı. Dört rakamı hatırla. ✨</div>
-    <input id="sitePassword" type="password" inputmode="numeric" maxlength="4" placeholder="••••" aria-label="Giriş şifresi">
-    <div class="inline-actions"><button id="loginButton">Kapıyı arala ✨</button></div>
-    <p id="loginError" role="status" style="color:#b14c70;min-height:24px"></p>
-    <span class="mini-badge">Biraz romantizm · bolca neşe</span>
-  </div>
+<div class="login-card">
+<div class="eyebrow">Sana özel, içten bir özür</div>
+<div style="font-size:3rem;margin:12px">🤍</div>
+<h1 style="font-size:clamp(2rem,8vw,3.5rem)">Elif’e Bir Özür</h1>
+<p>Elif, senin için küçük bir sürpriz hazırladım. Umarım yüzünde bir tebessüm oluşturur.</p>
+<div class="login-hint">🎂 Küçük bilgi: Giriş için küçük ipucu: 2012 ✨</div>
+<input aria-label="Giriş şifresi" id="sitePassword" inputmode="numeric" maxlength="4" placeholder="••••" type="password"/>
+<div class="inline-actions"><button id="loginButton">Kapıyı arala ✨</button></div>
+<p id="loginError" role="status" style="color:#b14c70;min-height:24px"></p>
+<span class="mini-badge">Biraz neşe · çokça samimiyet</span>
 </div>
-
+</div>
 <div id="app">
 <header class="topbar">
-  <div class="brand">Bizim Hikâyemiz <span class="sparkle">🤍</span></div>
-  <div class="top-actions">
-    <button id="musicTop">♫ Müziği başlat</button>
-    <button id="surpriseTop">Sürpriz 🎁</button>
-    <button id="themeTop">Renkler 🎨</button>
-  </div>
+<div class="brand">Elif’e Bir Özür <span class="sparkle">🤍</span></div>
+<div class="top-actions">
+<button id="musicTop">♫ Müziği başlat</button>
+<button id="surpriseTop">Sürpriz 🎁</button>
+<button id="themeTop">Renkler 🎨</button>
+</div>
 </header>
-
 <section class="hero" id="top">
-  <div class="hero-orbit one"></div><div class="hero-orbit two"></div>
-  <div class="hero-card">
-    <div class="eyebrow">Mehmet & Şevval · İki kişilik küçük bir evren</div>
-    <h1>Bizim Hikâyemiz <span class="sparkle">🤍</span></h1>
-    <p>Biraz tatlılık, biraz kahkaha, biraz da “bunu nasıl düşündün?” dedirten sürprizler… Bu sayfaların her köşesinde sana ait bir şey var.</p>
-    <div class="hero-actions">
-      <button onclick="document.getElementById('s01').scrollIntoView({behavior:'smooth'})">Hikâyeye başla ↓</button>
-      <button id="heroSurprise">Bana sürpriz yap ✨</button>
-    </div>
-  </div>
+<div class="hero-orbit one"></div><div class="hero-orbit two"></div>
+<div class="hero-card">
+<div class="eyebrow">Mehmet &amp; Elif · İki kişilik küçük bir evren</div>
+<h1>Elif’e Bir Özür <span class="sparkle">🤍</span></h1>
+<p>Bu sayfayı, seni üzdüğüm için özür dilemek ve gününe biraz olsun neşe katmak için hazırladım.</p>
+<div class="hero-actions">
+<button onclick="document.getElementById('s01').scrollIntoView({behavior:'smooth'})">Özrümü oku ↓</button>
+<button id="heroSurprise">Küçük bir sürpriz ✨</button>
+</div>
+</div>
 </section>
-
-<section class="section" id="s01">
-  <div class="section-head"><div class="number">01 · birlikte geçen zaman</div><h2>Birlikte Geçen Zaman</h2><p>10.12.2026'dan beri… Her saniyesi ayrı bir anı. ❤️</p></div>
-  <div class="timer" id="loveTimer">
-    <div><strong id="days">00</strong><span>GÜN</span></div>
-    <div><strong id="hours">00</strong><span>SAAT</span></div>
-    <div><strong id="minutes">00</strong><span>DAKİKA</span></div>
-    <div><strong id="seconds">00</strong><span>SANİYE</span></div>
-  </div>
-  <div class="center"><button id="firstNote">İlk küçük notu aç 💌</button><button id="shineRain">Işıltı yağmuru ✨</button></div>
+<section class="section" id="apology">
+<div class="section-head">
+<div class="number">SANA SÖYLEMEK İSTEDİĞİM</div>
+<h2 style="font-size:clamp(2rem,7vw,3.2rem)">Elif, senden gerçekten özür dilerim. 🤍</h2>
+<p>Bu mesajı bahane üretmek için değil, yaptığım hatayı kabul etmek için yazıyorum.</p>
+</div>
+<article class="card rose" style="padding:clamp(24px,5vw,48px);font-size:clamp(1.05rem,2.5vw,1.25rem);line-height:1.9">
+<p><strong>Elif,</strong></p>
+<p>Dün sana ettiğim küfürler ve son günlerde söylediğim kırıcı sözler için çok özür dilerim. Sana böyle konuşmamam gerekiyordu. Ne kadar sinirli olursam olayım, bu sana saygısızlık etmemi haklı çıkarmaz. Kalbini kırdım, seni üzdüm ve ağlamana sebep oldum. Bunun sorumluluğu bana ait.</p>
+<p>“Özür dilerim” demek yaşattıklarımı bir anda silmiyor, bunun farkındayım. Senden hemen beni affetmeni ya da hiçbir şey olmamış gibi davranmanı beklemiyorum. Kırgın olman çok anlaşılır. İstersen zamana ihtiyacın olsun; buna saygı duyacağım.</p>
+<p>Sana karşı daha dikkatli, sakin ve saygılı davranmam gerektiğini anladım. Bundan sonra öfkemi sana yöneltmemek, düşünmeden konuşmamak ve sınırlarına saygı göstermek için çaba göstereceğim. Bunu sadece sözle değil, davranışlarımla da göstermem gerekiyor.</p>
+<p>Bu sayfaya biraz müzik, birkaç eğlenceli şey ve küçük sürprizler koydum. Belki yüzünde minicik bir tebessüm oluşturur. Ama bunların hiçbiri özrümün karşılığı ya da senden bir cevap alma beklentisi değil.</p>
+<p><strong>Üzgünüm Elif. Seni kırdığım için içtenlikle özür dilerim. Umarım bugün kendini biraz daha iyi hissedersin. Kendine iyi bak. 🤍</strong></p>
+<p style="text-align:right;margin-top:28px">— Mehmet</p>
+</article>
+<div class="center" style="margin-top:18px"><button id="apologyConfetti">Biraz neşe gönder ✨</button></div>
+</section><section class="section" id="s01" style="display:none!important">
+<div class="section-head"><div class="number">01 · birlikte geçen zaman</div><h2>Birlikte Geçen Zaman</h2><p>10.12.2026'dan beri… Her saniyesi ayrı bir anı. ❤️</p></div>
+<div class="timer" id="loveTimer">
+<div><strong id="days">00</strong><span>GÜN</span></div>
+<div><strong id="hours">00</strong><span>SAAT</span></div>
+<div><strong id="minutes">00</strong><span>DAKİKA</span></div>
+<div><strong id="seconds">00</strong><span>SANİYE</span></div>
+</div>
+<div class="center"><button id="firstNote">İlk küçük notu aç 💌</button><button id="shineRain">Işıltı yağmuru ✨</button></div>
 </section>
-
-<section class="section" id="s02">
-  <div class="section-head"><div class="number">02 · başlangıcımız</div><h2>Hikâyemizin Başlangıcı</h2><p>Bir mesajla başlayan, her gün yeni bir ayrıntısı güzelleşen hikâye.</p></div>
-  <div class="grid">
-    <article class="card rose"><h3>💌 İlk mesajın hissi</h3><p>Bir bildirimin bile koca bir günü güzelleştirebilmesi… Bazen küçücük bir “merhaba”, kocaman bir gülümsemenin başlangıcı olur.</p><button data-popup="İlk mesajın sihri" data-message="Bazı bildirimler ekranda birkaç saniye kalır; bıraktığı gülümseme ise bütün güne yayılır. 🤍">Bu hissi hatırla</button></article>
-    <article class="card lilac"><h3>🌱 Birlikte öğrenmek</h3><p>Her gün birbirimizi biraz daha tanımak; bazen aynı şeye gülmek, bazen farklı düşünsek de birbirimizi dinlemek.</p><button data-popup="Küçük sözümüz" data-message="Birbirimizi dinlemek, dürüst olmak ve güzel şeyleri birlikte çoğaltmak. Küçük ama kıymetli sözümüz bu.">Küçük sözümüz</button></article>
-  </div>
+<section class="section" id="s02" style="display:none!important">
+<div class="section-head"><div class="number">02 · başlangıcımız</div><h2>Hikâyemizin Başlangıcı</h2><p>Bir mesajla başlayan, her gün yeni bir ayrıntısı güzelleşen hikâye.</p></div>
+<div class="grid">
+<article class="card rose"><h3>💌 İlk mesajın hissi</h3><p>Bir bildirimin bile koca bir günü güzelleştirebilmesi… Bazen küçücük bir “merhaba”, kocaman bir gülümsemenin başlangıcı olur.</p><button data-message="Bazı bildirimler ekranda birkaç saniye kalır; bıraktığı gülümseme ise bütün güne yayılır. 🤍" data-popup="İlk mesajın sihri">Bu hissi hatırla</button></article>
+<article class="card lilac"><h3>🌱 Birlikte öğrenmek</h3><p>Her gün birbirimizi biraz daha tanımak; bazen aynı şeye gülmek, bazen farklı düşünsek de birbirimizi dinlemek.</p><button data-message="Birbirimizi dinlemek, dürüst olmak ve güzel şeyleri birlikte çoğaltmak. Küçük ama kıymetli sözümüz bu." data-popup="Küçük sözümüz">Küçük sözümüz</button></article>
+</div>
 </section>
-
 <section class="section" id="s03">
-  <div class="section-head"><div class="number">03 · fotoğraf albümü</div><h2>Anılarımız 🤍</h2><p>Bazı anlar fotoğrafa sığar; hissettirdikleri ise kocaman kalır. Fotoğraflara dokun, büyüsünler.</p></div>
-  <div class="gallery couple-gallery">
-    <figure class="photo-card"><img src="ayse_sevval_cift_1_4.png" alt="Birlikte çekildiğiniz ilk anı" loading="lazy"><div class="media-fallback">📷 İlk ortak anınız burada</div><figcaption>Birlikte çekildiğiniz ilk anı</figcaption></figure>
-    <figure class="photo-card"><img src="ayse_sevval_cift_2_3-2.png" alt="Birlikte biriktirdiğiniz güzel anı" loading="lazy"><div class="media-fallback">📷 Güzel anılarınız burada</div><figcaption>Birlikte biriktirdiğimiz güzel anılardan biri 🤍</figcaption></figure>
-    <figure class="photo-card"><img src="ayse_sevval_siyah_beyaz_satafatli.jpg" alt="Siyah beyaz birlikte fotoğrafınız" loading="lazy"><div class="media-fallback">📷 Zamansız bir kare</div><figcaption>Zamansız bir kare, bize ait bir anı 🖤</figcaption></figure>
-  </div>
-  <div class="center inline-actions"><button id="shufflePhotos">Albümü karıştır 🎞</button><button id="albumConfetti">Albüm kutlaması ✨</button></div>
+<div class="section-head"><div class="number">03 · fotoğraf albümü</div><h2>Anılarımız 🤍</h2><p>Bazı anlar fotoğrafa sığar; hissettirdikleri ise kocaman kalır. Fotoğraflara dokun, büyüsünler.</p></div>
+<div class="gallery couple-gallery">
+<figure class="photo-card"><img alt="Birlikte çekildiğiniz ilk anı" loading="lazy" src="ayse_sevval_cift_1_4.png"/><div class="media-fallback">📷 İlk ortak anınız burada</div><figcaption>Birlikte çekildiğiniz ilk anı</figcaption></figure>
+<figure class="photo-card"><img alt="Birlikte biriktirdiğiniz güzel anı" loading="lazy" src="ayse_sevval_cift_2_3-2.png"/><div class="media-fallback">📷 Güzel anılarınız burada</div><figcaption>Birlikte biriktirdiğimiz güzel anılardan biri 🤍</figcaption></figure>
+<figure class="photo-card"><img alt="Siyah beyaz birlikte fotoğrafınız" loading="lazy" src="ayse_sevval_siyah_beyaz_satafatli.jpg"/><div class="media-fallback">📷 Zamansız bir kare</div><figcaption>Zamansız bir kare, bize ait bir anı 🖤</figcaption></figure>
+</div>
+<div class="center inline-actions"><button id="shufflePhotos">Albümü karıştır 🎞</button><button id="albumConfetti">Albüm kutlaması ✨</button></div>
 </section>
-
-<section class="section" id="s04">
-  <div class="section-head"><div class="number">04 · bize ait kelimeler</div><h2>Paşam & Gülüm</h2><p>Bazen küçücük bir kelime, kocaman bir gülümseme demek.</p></div>
-  <div class="grid">
-    <div class="card peach center"><div class="eyebrow">PAŞAM</div><h3>Senin bana seslenişin</h3><div style="font-size:2rem">🤍</div></div>
-    <div class="card rose center"><div class="eyebrow">GÜLÜM</div><h3>Benim sana seslenişim</h3><div style="font-size:2rem">💗</div></div>
-  </div>
-  <div class="center"><button id="nicknameButton">Bugünün hitabını çek 🎲</button></div>
+<section class="section" id="s04" style="display:none!important">
+<div class="section-head"><div class="number">04 · bize ait kelimeler</div><h2>Paşam &amp; Gülüm</h2><p>Bazen küçücük bir kelime, kocaman bir gülümseme demek.</p></div>
+<div class="grid">
+<div class="card peach center"><div class="eyebrow">PAŞAM</div><h3>Senin bana seslenişin</h3><div style="font-size:2rem">🤍</div></div>
+<div class="card rose center"><div class="eyebrow">GÜLÜM</div><h3>Benim sana seslenişim</h3><div style="font-size:2rem">💗</div></div>
+</div>
+<div class="center"><button id="nicknameButton">Bugünün hitabını çek 🎲</button></div>
 </section>
-
-<section class="section" id="s05">
-  <div class="section-head"><div class="number">05 · sevdiğim ayrıntılar</div><h2>Kahve Gözlüm 🤎</h2><p>Birini özel yapan şey bazen büyük hareketler değil, küçücük ayrıntılardır.</p></div>
-  <div class="card rose"><p>Sana bazen seni neden bu kadar sevdiğimi anlatmak istiyorum ama nereden başlayacağımı bile bilmiyorum. İlgini, samimiyetini, beni önemsemeni ve küçücük şeylerle bile değerli hissettirmeyi bilmeni seviyorum.</p><p>Birlikte gülebildiğimiz anları, kendin gibi oluşunu ve her gün birbirimizi biraz daha tanımamızı seviyorum. Benim için çok özelsin. ❤️</p></div>
-  <div class="center"><button id="complimentButton">Bir güzel ayrıntı daha 🌸</button></div>
+<section class="section" id="s05" style="display:none!important">
+<div class="section-head"><div class="number">05 · sevdiğim ayrıntılar</div><h2>Kahve Gözlüm 🤎</h2><p>Birini özel yapan şey bazen büyük hareketler değil, küçücük ayrıntılardır.</p></div>
+<div class="card rose"><p>Sana bazen seni neden bu kadar sevdiğimi anlatmak istiyorum ama nereden başlayacağımı bile bilmiyorum. İlgini, samimiyetini, beni önemsemeni ve küçücük şeylerle bile değerli hissettirmeyi bilmeni seviyorum.</p><p>Birlikte gülebildiğimiz anları, kendin gibi oluşunu ve her gün birbirimizi biraz daha tanımamızı seviyorum. Benim için çok özelsin. ❤️</p></div>
+<div class="center"><button id="complimentButton">Bir güzel ayrıntı daha 🌸</button></div>
 </section>
-
 <section class="section" id="s06">
-  <div class="section-head"><div class="number">06 · arşivden</div><h2>Küçük Mehmet 😂</h2><p>Bir zamanlar ben… Şimdiki hâlime gelene kadar arşivden birkaç kanıt. 😄</p></div>
-  <div class="gallery">
-    <figure class="photo-card"><img src="kucuk-mehmet/gul-bahcesi.jpg" alt="Güllerin arasında çocukluk fotoğrafı" loading="lazy"><div class="media-fallback">🌹 Arşiv fotoğrafı</div><figcaption>Güllerin arasında küçük Mehmet 🌹</figcaption></figure>
-    <figure class="photo-card"><img src="kucuk-mehmet/birinci-sinif.jpg" alt="Birinci sınıf fotoğrafı" loading="lazy"><div class="media-fallback">🎒 Arşiv fotoğrafı</div><figcaption>1. sınıf: daha dünyadan haberim yok 😂</figcaption></figure>
-    <figure class="photo-card"><img src="kucuk-mehmet/dorduncu-sinif-1.jpg" alt="Dördüncü sınıf fotoğrafı" loading="lazy"><div class="media-fallback">📚 Arşiv fotoğrafı</div><figcaption>4. sınıf arşivinden bir kare</figcaption></figure>
-    <figure class="photo-card"><img src="kucuk-mehmet/dorduncu-sinif-2.jpg" alt="Dördüncü sınıftan ikinci fotoğraf" loading="lazy"><div class="media-fallback">😎 Arşiv fotoğrafı</div><figcaption>4. sınıf: karakter gelişimi sürüyor 😎</figcaption></figure>
-    <figure class="photo-card"><img src="kucuk-mehmet/sunnet.jpg" alt="Çocukluk kutlama fotoğrafı" loading="lazy"><div class="media-fallback">🎉 Arşiv fotoğrafı</div><figcaption>Eski günlerden bir kare 😊</figcaption></figure>
-  </div>
-  <div class="center"><button id="kidRoast">Küçük Mehmet'e yorum yap 😂</button><button id="archiveAward">Arşiv ödül töreni 🏆</button></div>
+<div class="section-head"><div class="number">06 · arşivden</div><h2>Küçük Mehmet 😂</h2><p>Bir zamanlar ben… Şimdiki hâlime gelene kadar arşivden birkaç kanıt. 😄</p></div>
+<div class="gallery">
+<figure class="photo-card"><img alt="Güllerin arasında çocukluk fotoğrafı" loading="lazy" src="küçük-mehmet/gül-bahçesi.jpg"/><div class="media-fallback">🌹 Arşiv fotoğrafı</div><figcaption>Güllerin arasında küçük Mehmet 🌹</figcaption></figure>
+<figure class="photo-card"><img alt="Birinci sınıf fotoğrafı" loading="lazy" src="küçük-mehmet/birinci-sinif.jpg"/><div class="media-fallback">🎒 Arşiv fotoğrafı</div><figcaption>1. sınıf: daha dünyadan haberim yok 😂</figcaption></figure>
+<figure class="photo-card"><img alt="Dördüncü sınıf fotoğrafı" loading="lazy" src="küçük-mehmet/dorduncu-sinif-1.jpg"/><div class="media-fallback">📚 Arşiv fotoğrafı</div><figcaption>4. sınıf arşivinden bir kare</figcaption></figure>
+<figure class="photo-card"><img alt="Dördüncü sınıftan ikinci fotoğraf" loading="lazy" src="küçük-mehmet/dorduncu-sinif-2.jpg"/><div class="media-fallback">😎 Arşiv fotoğrafı</div><figcaption>4. sınıf: karakter gelişimi sürüyor 😎</figcaption></figure>
+<figure class="photo-card"><img alt="Çocukluk kutlama fotoğrafı" loading="lazy" src="küçük-mehmet/sunnet.jpg"/><div class="media-fallback">🎉 Arşiv fotoğrafı</div><figcaption>Eski günlerden bir kare 😊</figcaption></figure>
+</div>
+<div class="center"><button id="kidRoast">Küçük Mehmet'e yorum yap 😂</button><button id="archiveAward">Arşiv ödül töreni 🏆</button></div>
 </section>
-
 <section class="section" id="s07">
-  <div class="section-head"><div class="number">07 · müzik kutusu</div><h2>Bizim Şarkılarımız 🎶</h2><p>Bir şarkı seç. Fotoğraflara bakarken arkada çalsın. Tarayıcı müziği otomatik başlatmazsa oynat düğmesine dokun.</p></div>
-  <div class="music-box">
-    <div class="eyebrow">KÜÇÜK MÜZİK KUTUSU</div><h3 id="trackName">Böyle İyi</h3>
-    <select id="trackSelect" aria-label="Şarkı seç">
-      <option value="0">Böyle İyi</option><option value="1">İnti Aşk</option><option value="2">Ki Sen</option><option value="3">Ne Farkeder</option><option value="4">Dünyadan Uzak</option>
-    </select>
-    <audio id="audio" preload="metadata" controls></audio>
-    <div class="meter"><span id="audioProgress"></span></div>
-    <div class="music-meta"><span id="audioTime">00:00 / 00:00</span> · <span id="musicStatus">Bir şarkı seç 🤍</span></div>
-    <div class="inline-actions"><button id="prevTrack">⏮ Önceki</button><button id="playTrack">▶ Oynat</button><button id="nextTrack">Sonraki ⏭</button></div>
-    <p id="audioHint" role="status">Müzik hazır. Başlatmak için dokun.</p>
-    <label>Ses <input id="volume" type="range" min="0" max="100" value="55"></label>
-  </div>
+<div class="section-head"><div class="number">07 · müzik kutusu</div><h2>Bizim Şarkılarımız 🎶</h2><p>Bir şarkı seç. Fotoğraflara bakarken arkada çalsın. Tarayıcı müziği otomatik başlatmazsa oynat düğmesine dokun.</p></div>
+<div class="music-box">
+<div class="eyebrow">KÜÇÜK MÜZİK KUTUSU</div><h3 id="trackName">Böyle İyi</h3>
+<select aria-label="Şarkı seç" id="trackSelect">
+<option value="0">Böyle İyi</option><option value="1">İnti Aşk</option><option value="2">Ki Sen</option><option value="3">Ne Farkeder</option><option value="4">Dünyadan Uzak</option>
+</select>
+<audio controls="" id="audio" preload="metadata"></audio>
+<div class="meter"><span id="audioProgress"></span></div>
+<div class="music-meta"><span id="audioTime">00:00 / 00:00</span> · <span id="musicStatus">Bir şarkı seç 🤍</span></div>
+<div class="inline-actions"><button id="prevTrack">⏮ Önceki</button><button id="playTrack">▶ Oynat</button><button id="nextTrack">Sonraki ⏭</button></div>
+<p id="audioHint" role="status">Müzik hazır. Başlatmak için dokun.</p>
+<label>Ses <input id="volume" max="100" min="0" type="range" value="55"/></label>
+</div>
 </section>
-
 <section class="section" id="s08">
-  <div class="section-head"><div class="number">08 · kahkaha molası</div><h2>Gülümseme Molası 😂</h2><p>Bu bölümde ciddi olmak zorunlu değil. Şaka makinesini çalıştır.</p></div>
-  <div class="action-grid">
-    <article class="card peach action-card"><div class="emoji">🎭</div><h3>Şaka makinesi</h3><p>Kalite garantisi yok, gülme ihtimali var. 😅</p><button id="jokeButton">Şaka üret</button></article>
-    <article class="card rose action-card"><div class="emoji">💗</div><h3>Gülümseme butonu</h3><p>Biraz ışıltı, biraz neşe.</p><button id="smileButton">Gülümsemeyi aç</button></article>
-    <article class="card mint action-card"><div class="emoji">🎯</div><h3>Rastgele mini görev</h3><p>Birlikte yapılabilecek küçük bir şey.</p><button id="taskButton">Görev çek</button></article>
-    <article class="card lilac action-card"><div class="emoji">🎲</div><h3>Şans çarkı</h3><p>Bugünün minik sürprizi ne olacak?</p><button id="wheelButton">Çarkı çevir</button></article>
-  </div>
+<div class="section-head"><div class="number">08 · kahkaha molası</div><h2>Gülümseme Molası 😂</h2><p>Bu bölümde ciddi olmak zorunlu değil. Şaka makinesini çalıştır.</p></div>
+<div class="action-grid">
+<article class="card peach action-card"><div class="emoji">🎭</div><h3>Şaka makinesi</h3><p>Kalite garantisi yok, gülme ihtimali var. 😅</p><button id="jokeButton">Şaka üret</button></article>
+<article class="card rose action-card"><div class="emoji">💗</div><h3>Gülümseme butonu</h3><p>Biraz ışıltı, biraz neşe.</p><button id="smileButton">Gülümsemeyi aç</button></article>
+<article class="card mint action-card"><div class="emoji">🎯</div><h3>Rastgele mini görev</h3><p>Birlikte yapılabilecek küçük bir şey.</p><button id="taskButton">Görev çek</button></article>
+<article class="card lilac action-card"><div class="emoji">🎲</div><h3>Şans çarkı</h3><p>Bugünün minik sürprizi ne olacak?</p><button id="wheelButton">Çarkı çevir</button></article>
+</div>
 </section>
-
-<section class="section" id="s09">
-  <div class="section-head"><div class="number">09 · acil bağlantı</div><h2>Aşk Hattı 💌</h2><p>Hangi servise ihtiyacın varsa düğmeye bas. Hatların hepsi açık. 😄</p></div>
-  <div class="action-grid">
-    <button data-hotline="özlem">☎ Özlem hattı</button><button data-hotline="saçmalama">☎ Saçmalama hattı</button>
-    <button data-hotline="kıskançlık">☎ Kıskançlık alarmı</button><button data-hotline="gülme">☎ Acil gülme servisi</button>
-    <button data-hotline="gece">☎ Gece 3 düşünceleri</button><button data-hotline="iltifat">☎ İltifat merkezi</button>
-  </div>
+<section class="section" id="s09" style="display:none!important">
+<div class="section-head"><div class="number">09 · acil bağlantı</div><h2>Aşk Hattı 💌</h2><p>Hangi servise ihtiyacın varsa düğmeye bas. Hatların hepsi açık. 😄</p></div>
+<div class="action-grid">
+<button data-hotline="özlem">☎ Özlem hattı</button><button data-hotline="saçmalama">☎ Saçmalama hattı</button>
+<button data-hotline="kıskançlık">☎ Kıskançlık alarmı</button><button data-hotline="gülme">☎ Acil gülme servisi</button>
+<button data-hotline="gece">☎ Gece 3 düşünceleri</button><button data-hotline="iltifat">☎ İltifat merkezi</button>
+</div>
 </section>
-
-<section class="section" id="s10">
-  <div class="section-head"><div class="number">10 · rol değişimi</div><h2>Bugün Roller Değişti! 😄</h2><p>Şimdi sıra sende. Bugün roller değişti: sen benim yerime geç, ben de senin yerine. Bakalım kim daha çok gülecek?</p></div>
-  <div class="card lilac center"><p>Sen: “Neredesin?”<br>Ben: “Kalbinde konum açık, oradayım.” 😂</p><p>Ben: “Bir şey mi oldu?”<br>Sen: “Yok.”<br>Ben: “Bu ‘yok’un açıklaması kaç sayfa?” 😅</p></div>
-  <div class="center"><button id="roleButton">Yeni rol senaryosu 🎲</button></div>
+<section class="section" id="s10" style="display:none!important">
+<div class="section-head"><div class="number">10 · rol değişimi</div><h2>Bugün Roller Değişti! 😄</h2><p>Şimdi sıra sende. Bugün roller değişti: sen benim yerime geç, ben de senin yerine. Bakalım kim daha çok gülecek?</p></div>
+<div class="card lilac center"><p>Sen: “Neredesin?”<br/>Ben: “Kalbinde konum açık, oradayım.” 😂</p><p>Ben: “Bir şey mi oldu?”<br/>Sen: “Yok.”<br/>Ben: “Bu ‘yok’un açıklaması kaç sayfa?” 😅</p></div>
+<div class="center"><button id="roleButton">Yeni rol senaryosu 🎲</button></div>
 </section>
-
 <section class="section" id="s11">
-  <div class="section-head"><div class="number">11 · bize ait bir galaksi</div><h2>Küçük Evrenimiz 🌌</h2><p>Bu koca evrende milyarlarca yıldız var. Bir tanesine dokun, küçük bir dilek çıksın.</p></div>
-  <div class="grid" id="starfield">
-    <button data-star="1">✦ Yıldız 1</button><button data-star="2">✧ Yıldız 2</button><button data-star="3">✦ Yıldız 3</button><button data-star="4">✧ Yıldız 4</button>
-  </div>
-  <div class="center"><button id="starRain">Yıldız yağmuru ✨</button></div>
+<div class="section-head"><div class="number">11 · bize ait bir galaksi</div><h2>Küçük Evrenimiz 🌌</h2><p>Bu koca evrende milyarlarca yıldız var. Bir tanesine dokun, küçük bir dilek çıksın.</p></div>
+<div class="grid" id="starfield">
+<button data-star="1">✦ Yıldız 1</button><button data-star="2">✧ Yıldız 2</button><button data-star="3">✦ Yıldız 3</button><button data-star="4">✧ Yıldız 4</button>
+</div>
+<div class="center"><button id="starRain">Yıldız yağmuru ✨</button></div>
 </section>
-
 <section class="section" id="s12">
-  <div class="section-head"><div class="number">12 · minik hayvan molası</div><h2>Kedi & Köpek Kulübü 🐾</h2><p>Bu köşenin görevi belli: ekrana biraz pati, biraz neşe getirmek.</p></div>
-  <div class="action-grid">
-    <article class="card peach action-card"><div class="emoji">🐱</div><h3>Minik kedi</h3><p>Miyav! Bugünkü görev: bir kez gülümsemek.</p><button data-animal="cat">Kediden mesaj al</button></article>
-    <article class="card mint action-card"><div class="emoji">🐶</div><h3>Neşeli köpek</h3><p>Hav! Bugünkü görev: kendine iyi davranmak.</p><button data-animal="dog">Köpekten mesaj al</button></article>
-    <article class="card lilac action-card"><div class="emoji">🦋</div><h3>Kelebek postacısı</h3><p>Kanatlarında minicik bir sürpriz taşıyor.</p><button data-animal="butterfly">Postayı getir</button></article>
-  </div>
+<div class="section-head"><div class="number">12 · minik hayvan molası</div><h2>Kedi &amp; Köpek Kulübü 🐾</h2><p>Bu köşenin görevi belli: ekrana biraz pati, biraz neşe getirmek.</p></div>
+<div class="action-grid">
+<article class="card peach action-card"><div class="emoji">🐱</div><h3>Minik kedi</h3><p>Miyav! Bugünkü görev: bir kez gülümsemek.</p><button data-animal="cat">Kediden mesaj al</button></article>
+<article class="card mint action-card"><div class="emoji">🐶</div><h3>Neşeli köpek</h3><p>Hav! Bugünkü görev: kendine iyi davranmak.</p><button data-animal="dog">Köpekten mesaj al</button></article>
+<article class="card lilac action-card"><div class="emoji">🦋</div><h3>Kelebek postacısı</h3><p>Kanatlarında minicik bir sürpriz taşıyor.</p><button data-animal="butterfly">Postayı getir</button></article>
+</div>
 </section>
-
 <section class="section" id="s13">
-  <div class="section-head"><div class="number">13 · mini oyun</div><h2>Kalp Oyunu 💝</h2><p>10 kalbe ulaş. Her dokunuşta puan yükselsin.</p></div>
-  <div class="card center">
-    <div class="big-number"><span id="score">0</span> <span style="font-size:1rem">PUAN</span></div>
-    <p>HEDEF: 10</p><div class="progress-track"><span id="gameProgress"></span></div>
-    <button id="heartGame" style="font-size:1.3rem;padding:20px 32px">♡ Kalbi yakala</button>
-    <div><button id="resetGame">Yeniden başlat ↻</button></div>
-  </div>
-  <div class="card peach center" style="margin-top:16px"><h3>Emoji bilmecesi</h3><div style="font-size:2rem">🌙 + 💬 + 💗 = ?</div><div class="inline-actions"><button data-answer="wrong">Kahve molası</button><button data-answer="right">Gece sohbeti</button><button data-answer="wrong">Tatil planı</button></div></div>
+<div class="section-head"><div class="number">13 · mini oyun</div><h2>Kalp Oyunu 💝</h2><p>10 kalbe ulaş. Her dokunuşta puan yükselsin.</p></div>
+<div class="card center">
+<div class="big-number"><span id="score">0</span> <span style="font-size:1rem">PUAN</span></div>
+<p>HEDEF: 10</p><div class="progress-track"><span id="gameProgress"></span></div>
+<button id="heartGame" style="font-size:1.3rem;padding:20px 32px">♡ Kalbi yakala</button>
+<div><button id="resetGame">Yeniden başlat ↻</button></div>
+</div>
+<div class="card peach center" style="margin-top:16px"><h3>Emoji bilmecesi</h3><div style="font-size:2rem">🌙 + 💬 + 💗 = ?</div><div class="inline-actions"><button data-answer="wrong">Kahve molası</button><button data-answer="right">Gece sohbeti</button><button data-answer="wrong">Tatil planı</button></div></div>
 </section>
-
-<section class="section" id="s14">
-  <div class="section-head"><div class="number">14 · içimde kalmasın</div><h2>İçimde Kalmasın…</h2><p>Birbirimizi istemeden kırdığımızda susup biriktirmek yerine, sakinleşince konuşmayı ve anlamayı seçelim.</p></div>
-  <div class="card rose"><p>Benim için önemli olan kimin haklı çıktığı değil; ikimizin de duyulduğunu, anlaşıldığını ve değer gördüğünü hissetmesi. Hata yaptığımızda özür dileyebilelim, telafi etmek için de gerçekten çaba gösterelim. 🤍</p><p class="center"><strong>Karşılıklı sözümüz: Birbirimizi kırmadan konuşmaya, kırıldığımızda da birbirimizi dinlemeye çalışalım.</strong></p></div>
+<section class="section" id="s14" style="display:none!important">
+<div class="section-head"><div class="number">14 · içimde kalmasın</div><h2>İçimde Kalmasın…</h2><p>Birbirimizi istemeden kırdığımızda susup biriktirmek yerine, sakinleşince konuşmayı ve anlamayı seçelim.</p></div>
+<div class="card rose"><p>Benim için önemli olan kimin haklı çıktığı değil; ikimizin de duyulduğunu, anlaşıldığını ve değer gördüğünü hissetmesi. Hata yaptığımızda özür dileyebilelim, telafi etmek için de gerçekten çaba gösterelim. 🤍</p><p class="center"><strong>Karşılıklı sözümüz: Birbirimizi kırmadan konuşmaya, kırıldığımızda da birbirimizi dinlemeye çalışalım.</strong></p></div>
 </section>
-
-<section class="section" id="s15">
-  <div class="section-head"><div class="number">15 · uzaklara rağmen</div><h2>Mesafeyi Kapat ✨</h2><p>Bir gün mesajların yerini yan yana edilen sohbetler, ekranın yerini gerçek bir gülümseme alacak. O güne kadar birbirimize sabırla ve güvenle eşlik edelim.</p></div>
-  <div class="grid">
-    <article class="card blue"><h3>💌 Gelecekten mesaj</h3><p>Bir günün içinden bugüne küçük bir not.</p><button id="futureMessageButton">Mesajı oku</button></article>
-    <article class="card mint"><h3>🎡 Birlikte yapılacaklar</h3><p>Bir sonraki güzel planı seç.</p><button id="planButton">Plan öner</button></article>
-  </div>
+<section class="section" id="s15" style="display:none!important">
+<div class="section-head"><div class="number">15 · uzaklara rağmen</div><h2>Mesafeyi Kapat ✨</h2><p>Bir gün mesajların yerini yan yana edilen sohbetler, ekranın yerini gerçek bir gülümseme alacak. O güne kadar birbirimize sabırla ve güvenle eşlik edelim.</p></div>
+<div class="grid">
+<article class="card blue"><h3>💌 Gelecekten mesaj</h3><p>Bir günün içinden bugüne küçük bir not.</p><button id="futureMessageButton">Mesajı oku</button></article>
+<article class="card mint"><h3>🎡 Birlikte yapılacaklar</h3><p>Bir sonraki güzel planı seç.</p><button id="planButton">Plan öner</button></article>
+</div>
 </section>
-
-<section class="section" id="s16">
-  <div class="section-head"><div class="number">16 · iyi ki</div><h2>Neden İyi ki Sen?</h2><p>Biraz da seni neden bu kadar takdir ettiğimi söyleme sırası bende.</p></div>
-  <div class="grid">
-    <div class="card rose"><h3>🌷 Güzelliğin</h3><p>Yalnızca dışarıdan görünen değil; tavrında, gülüşünde ve küçük ayrıntılarda hissettirdiğin güzellik.</p></div>
-    <div class="card lilac"><h3>✨ Samimiyetin</h3><p>Kendin gibi oluşun, içtenliğin ve olduğun kişiyi saklamadan gösterebilmen.</p></div>
-    <div class="card peach"><h3>💗 İnceliğin</h3><p>Küçük şeyleri fark edebilmen ve bazen hiç beklemediğim anda günümü güzelleştirmen.</p></div>
-    <div class="card mint"><h3>😂 Neşen</h3><p>Birlikte gülebildiğimiz anlar. Bazen en sıradan günü bile hatırlanacak bir ana çeviriyorsun.</p></div>
-  </div>
-  <div class="center"><button id="reasonButton">Bir neden daha 🌸</button></div>
+<section class="section" id="s16" style="display:none!important">
+<div class="section-head"><div class="number">16 · iyi ki</div><h2>Neden İyi ki Sen?</h2><p>Biraz da seni neden bu kadar takdir ettiğimi söyleme sırası bende.</p></div>
+<div class="grid">
+<div class="card rose"><h3>🌷 Güzelliğin</h3><p>Yalnızca dışarıdan görünen değil; tavrında, gülüşünde ve küçük ayrıntılarda hissettirdiğin güzellik.</p></div>
+<div class="card lilac"><h3>✨ Samimiyetin</h3><p>Kendin gibi oluşun, içtenliğin ve olduğun kişiyi saklamadan gösterebilmen.</p></div>
+<div class="card peach"><h3>💗 İnceliğin</h3><p>Küçük şeyleri fark edebilmen ve bazen hiç beklemediğim anda günümü güzelleştirmen.</p></div>
+<div class="card mint"><h3>😂 Neşen</h3><p>Birlikte gülebildiğimiz anlar. Bazen en sıradan günü bile hatırlanacak bir ana çeviriyorsun.</p></div>
+</div>
+<div class="center"><button id="reasonButton">Bir neden daha 🌸</button></div>
 </section>
-
-<section class="section" id="s17">
-  <div class="section-head"><div class="number">17 · beklenmedik notlar</div><h2>Sürpriz Mesajlar & Mühürlü Zarflar 💌</h2><p>Zarfların bazıları küçük notlar taşıyor. Özel kutunun anahtarı ise sana verdiğim ipucunda saklı.</p></div>
-  <div class="envelopes">
-    <div class="envelope"><div class="seal">💌</div><h3>Birinci zarf</h3><p>Bir dokunuş kadar yakın.</p><button data-envelope="0">Zarfı aç</button></div>
-    <div class="envelope"><div class="seal">🌷</div><h3>İkinci zarf</h3><p>İçinde minicik bir tebessüm.</p><button data-envelope="1">Zarfı aç</button></div>
-    <div class="envelope"><div class="seal">✨</div><h3>Üçüncü zarf</h3><p>Beklenmedik bir cümle.</p><button data-envelope="2">Zarfı aç</button></div>
-  </div>
-  <div class="locked-box">
-    <div style="font-size:2.5rem">🔒💝</div><h3>Mehmet'ten sana özel mektuplar</h3>
-    <p>Bu kutunun anahtarı Mehmet'in dünyaya geldiği yıl. Küçük ipucu: 2009.</p>
-    <input id="letterPassword" type="password" inputmode="numeric" maxlength="4" placeholder="Şifre">
-    <button id="unlockLetters">Mührü aç</button>
-    <div id="letterError" role="status"></div>
-    <div id="privateLetter" hidden>
-      <h3>Gülüm'e… 🤍</h3>
-      Şevval,
+<section class="section" id="s17" style="display:none!important">
+<div class="section-head"><div class="number">17 · beklenmedik notlar</div><h2>Sürpriz Mesajlar &amp; Mühürlü Zarflar 💌</h2><p>Zarfların bazıları küçük notlar taşıyor. Özel kutunun anahtarı ise sana verdiğim ipucunda saklı.</p></div>
+<div class="envelopes">
+<div class="envelope"><div class="seal">💌</div><h3>Birinci zarf</h3><p>Bir dokunuş kadar yakın.</p><button data-envelope="0">Zarfı aç</button></div>
+<div class="envelope"><div class="seal">🌷</div><h3>İkinci zarf</h3><p>İçinde minicik bir tebessüm.</p><button data-envelope="1">Zarfı aç</button></div>
+<div class="envelope"><div class="seal">✨</div><h3>Üçüncü zarf</h3><p>Beklenmedik bir cümle.</p><button data-envelope="2">Zarfı aç</button></div>
+</div>
+<div class="locked-box">
+<div style="font-size:2.5rem">🔒💝</div><h3>Mehmet'ten sana özel mektuplar</h3>
+<p>Bu kutunun anahtarı Mehmet'in dünyaya geldiği yıl. Küçük ipucu: 2009.</p>
+<input id="letterPassword" inputmode="numeric" maxlength="4" placeholder="Şifre" type="password"/>
+<button id="unlockLetters">Mührü aç</button>
+<div id="letterError" role="status"></div>
+<div hidden="" id="privateLetter">
+<h3>Gülüm'e… 🤍</h3>
+      Elif,
 
       Bu siteyi senin için hazırladım. Belki küçük bir sürpriz ama benim için anlamı çok büyük. Hayatıma kattığın güzellikler için teşekkür ederim. Her zaman mutlu olmanı ve yüzünün gülmesini dilerim. İyi ki varsın! ❤️
 
@@ -912,46 +910,40 @@ footer { text-align:center; padding:35px 16px 55px; color:#987b8e; }
 
       Her açtığında yüzünde küçük bir gülümseme olsun istedim. Çünkü sana olan güzel dileklerimin sonu yok. ❤️
 
-      Güzelim… Bütün bu sayfaları senin için hazırladım. Her birinde sana anlatmak istediğim başka bir duygum, göstermek istediğim başka bir sürpriz vardı. SENİ ÇOK SEVİYORUM. 💗
+      Güzelim… Umarım bu küçük sayfa gününe biraz neşe katar. SENİ ÇOK SEVİYORUM. 💗
 
       — Mehmet 🤍
     </div>
-  </div>
-  <div class="card gala center" style="margin-top:18px"><div style="font-size:2rem">❤️💛</div><h3>Kırmızı & Sarı Köşe</h3><p>Galatasaray ruhuna küçük bir selam! Bu köşe sarı-kırmızı sürprizlerle dolu.</p><button id="galaButton">Sarı-kırmızı konfeti!</button></div>
-</section>
-
-<section class="section" id="s18">
-  <div class="section-head"><div class="number">18 · uzaklara rağmen</div><h2>Sanal Sarılma 🥹</h2><p>Ekranın bu tarafında sana güzel dilekler gönderen biri var. Biraz dur, bu küçük animasyon sana gelsin.</p></div>
-  <div class="center"><div style="font-size:4rem" id="hugIcon">🫶</div><button id="hugButton">Sarılma paketini aç</button></div>
-</section>
-
-<section class="section" id="s19">
-  <div class="section-head"><div class="number">19 · geleceğe bırakılan</div><h2>Birinci Yıl Mektubu 💝</h2><p>Bu mektup birinci yıl dönümümüzde açılacak.</p></div>
-  <div class="card lilac center"><div class="big-number">10.12.2027</div><div class="timer" id="anniversaryTimer"><div><strong id="annDays">---</strong><span>GÜN</span></div><div><strong id="annHours">--</strong><span>SAAT</span></div><div><strong id="annMinutes">--</strong><span>DAKİKA</span></div><div><strong id="annSeconds">--</strong><span>SANİYE</span></div></div><p id="anniversaryText">Mektubun zamanı geldiğinde burada açılacak.</p><button id="anniversaryButton">Gelecekteki mektubu aç</button></div>
-</section>
-
-<section class="section" id="s20">
-  <div class="section-head"><div class="number">20 · son sayfa, ama son değil</div><h2>Son Mesajımız 🤍</h2><p>✦ ♡ ✦</p></div>
-  <div class="card rose center"><p>Bütün bu sayfaları senin için hazırladım. Her birinde sana anlatmak istediğim başka bir duygum, göstermek istediğim başka bir sürpriz vardı.</p><p>Bazen güldürmek, bazen şaşırtmak, bazen de kalbine dokunmak istedim.</p><h2>İYİ Kİ VARSIN. 💗</h2><p>Birlikte yazılacak daha çok güzel sayfa olsun.</p><button id="replayButton">Hikâyemizi yeniden yaşa ❤️</button><button id="finalConfetti">Final ışıltısı ✨</button></div>
-</section>
-
-<section class="section" id="settings">
-  <div class="section-head"><div class="number">kişisel görünüm</div><h2>Görünüm Ayarları</h2></div>
-  <div class="grid">
-    <div class="card"><h3>Yazı boyutu</h3><input id="fontSize" type="range" min="90" max="120" value="100"><span id="fontSizeLabel">%100</span></div>
-    <div class="card"><h3>Animasyonlar</h3><button id="motionButton">Animasyonları azalt</button><p>Cihazın hareket tercihine saygı duyar.</p></div>
-  </div>
-  <div class="center inline-actions"><button data-theme="rose">Pembe 🌸</button><button data-theme="lilac">Lila 💜</button><button data-theme="peach">Şeftali 🍑</button><button data-theme="mint">Mint 🌿</button></div>
-</section>
-<footer>Mehmet & Şevval · İki kişilik küçük bir evren 🤍 <button id="backTop">↑</button></footer>
 </div>
-
-<div class="popup" id="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
-  <div class="popup-card"><span class="popup-emoji" id="popupEmoji">💌</span><h2 id="popupTitle">Küçük sürpriz</h2><p id="popupText"></p><button class="popup-close" id="popupClose">Tamam 🤍</button></div>
+<div class="card gala center" style="margin-top:18px"><div style="font-size:2rem">❤️💛</div><h3>Kırmızı &amp; Sarı Köşe</h3><p>Galatasaray ruhuna küçük bir selam! Bu köşe sarı-kırmızı sürprizlerle dolu.</p><button id="galaButton">Sarı-kırmızı konfeti!</button></div>
+</section>
+<section class="section" id="s18" style="display:none!important">
+<div class="section-head"><div class="number">18 · uzaklara rağmen</div><h2>Sanal Sarılma 🥹</h2><p>Ekranın bu tarafında sana güzel dilekler gönderen biri var. Biraz dur, bu küçük animasyon sana gelsin.</p></div>
+<div class="center"><div id="hugIcon" style="font-size:4rem">🫶</div><button id="hugButton">Sarılma paketini aç</button></div>
+</section>
+<section class="section" id="s19" style="display:none!important">
+<div class="section-head"><div class="number">19 · geleceğe bırakılan</div><h2>Birinci Yıl Mektubu 💝</h2><p>Bu mektup birinci yıl dönümümüzde açılacak.</p></div>
+<div class="card lilac center"><div class="big-number">10.12.2027</div><div class="timer" id="anniversaryTimer"><div><strong id="annDays">---</strong><span>GÜN</span></div><div><strong id="annHours">--</strong><span>SAAT</span></div><div><strong id="annMinutes">--</strong><span>DAKİKA</span></div><div><strong id="annSeconds">--</strong><span>SANİYE</span></div></div><p id="anniversaryText">Mektubun zamanı geldiğinde burada açılacak.</p><button id="anniversaryButton">Gelecekteki mektubu aç</button></div>
+</section>
+<section class="section" id="s20">
+<div class="section-head"><div class="number">20 · son sayfa, ama son değil</div><h2>Küçük Bir Dilek 🤍</h2><p>✦ ♡ ✦</p></div>
+<div class="card rose center"><p>Umarım bu küçük sayfa gününe biraz neşe katar.</p><p>Seni üzdüğüm için tekrar özür dilerim. Kendine iyi davran ve güzel şeyler yaşa.</p><h2>GÜZEL GÜNLER SENİNLE OLSUN. 🤍</h2><p>Özrümü okuduğun için teşekkür ederim.</p><button id="replayButton">Sayfayı yeniden gez ✨</button><button id="finalConfetti">Final ışıltısı ✨</button></div>
+</section>
+<section class="section" id="settings">
+<div class="section-head"><div class="number">kişisel görünüm</div><h2>Görünüm Ayarları</h2></div>
+<div class="grid">
+<div class="card"><h3>Yazı boyutu</h3><input id="fontSize" max="120" min="90" type="range" value="100"/><span id="fontSizeLabel">%100</span></div>
+<div class="card"><h3>Animasyonlar</h3><button id="motionButton">Animasyonları azalt</button><p>Cihazın hareket tercihine saygı duyar.</p></div>
+</div>
+<div class="center inline-actions"><button data-theme="rose">Pembe 🌸</button><button data-theme="lilac">Lila 💜</button><button data-theme="peach">Şeftali 🍑</button><button data-theme="mint">Mint 🌿</button></div>
+</section>
+<footer>Mehmet &amp; Elif · İki kişilik küçük bir evren 🤍 <button id="backTop">↑</button></footer>
+</div>
+<div aria-labelledby="popupTitle" aria-modal="true" class="popup" id="popup" role="dialog">
+<div class="popup-card"><span class="popup-emoji" id="popupEmoji">💌</span><h2 id="popupTitle">Küçük sürpriz</h2><p id="popupText"></p><button class="popup-close" id="popupClose">Tamam 🤍</button></div>
 </div>
 <div class="confetti-layer" id="confettiLayer"></div>
-<div id="lightbox"><button id="lightboxClose">Kapat ✕</button><img id="lightboxImage" alt="Büyütülmüş fotoğraf"></div>
-
+<div id="lightbox"><button id="lightboxClose">Kapat ✕</button><img alt="Büyütülmüş fotoğraf" id="lightboxImage"/></div>
 <script>
 (() => {
 "use strict";
@@ -1109,6 +1101,7 @@ function updateTimers() {
 }
 setInterval(updateTimers,1000);
 
+$("apologyConfetti")?.addEventListener("click",()=>{confetti(45,["✨","🌼","⭐","🎈"]);popup("Biraz neşe","Umarım günün güzel geçer Elif. 🌷","✨");});
 $("firstNote").addEventListener("click",()=>popup("İlk küçük not 💌","Bu sayfanın ilk sürprizi şu: Bazen bir insanın varlığı, günün en güzel ayrıntısı olur. Sen benim için öyle bir ayrıntısın. 🤍","💌"));
 $("shineRain").addEventListener("click",()=>{confetti(55,["✨","🌟","💗","🌸"]);popup("Işıltı yağmuru","Bugün ekranına biraz parıltı, gününe biraz neşe bıraktım. ✨","🌟");});
 $("heroSurprise").addEventListener("click",()=>popup("Sürpriz bulundu!","Bu sitenin en güzel kısmı butonlar değil; hepsini senin için hazırlamış olmam. 🤍","🎁"));
@@ -1131,7 +1124,7 @@ $("nicknameButton").addEventListener("click",()=>popup("Bugünün hitabı",pick(
 $("complimentButton").addEventListener("click",()=>popup("Bir güzel ayrıntı daha",pick(["Gülüşün sıradan bir anı bile güzelleştirebiliyor. 🌸","Seninle konuşmak günün güzel molalarından biri. 🤍","Kendin gibi olman çok kıymetli. 💗","Birlikte gülebilmemizi seviyorum."]),"🌷"));
 $("kidRoast").addEventListener("click",()=>popup("Arşivden gelen yorum",pick(["Küçük Mehmet’in özgüveni fotoğraf çözünürlüğünden yüksekmiş. 😂","Bu karede gelecek planı: önce oyun, sonra yine oyun. 😎","Arşivden gelen karizma bildirimi alındı. 🌹"]),"😂"));
 $("archiveAward").addEventListener("click",()=>{confetti(30,["🏆","⭐","😂"]);popup("Arşiv ödül töreni","Yılın en iddialı çocukluk pozu ödülü… Küçük Mehmet'e gidiyor! 🏆","🏆");});
-$("jokeButton").addEventListener("click",()=>popup("Şaka makinesi",pick(["Aşkımız Wi-Fi gibi: görünmüyor ama bağlantı tam. 😂","Seni özledim diye telefona baktım; telefon da beni özlemiş. 😅","Kalbim bildirim gönderdi: yeni mesaj bekleniyor. 💌","Romantizm seviyem: çay koymayı bile şiir sanmak. ☕"]),"🎭"));
+$("jokeButton").addEventListener("click",()=>popup("Şaka makinesi",pick(["Wi-Fi çekmeyince modem bile biraz düşünmek istiyor. 😂","Telefonu aradım, elimdeymiş. Teknolojiyle aramız biraz karışık. 😅","Telefon bildirim verdi: gülümseme molası zamanı. 😄","Çay koyma uzmanlığı: suyu kaynatmayı başardım. ☕"]),"🎭"));
 $("smileButton").addEventListener("click",()=>{hearts(22);popup("Gülümseme açıldı","Ekrana minicik kalpler bıraktım. Şimdi sıra sende: bir gülümseme. 💗","😊");});
 $("taskButton").addEventListener("click",()=>popup("Mini görev",pick(["Birbirinize bugün komik bir fotoğraf gönderin. 😂","Sevdiğiniz bir şarkıyı birbirinize önerin. 🎶","Bugün içten bir teşekkür edin. 🤍","Birlikte yapmak istediğiniz küçük bir şeyi konuşun. 🌷"]),"🎯"));
 $("wheelButton").addEventListener("click",()=>popup("Şans çarkı",pick(["Bugünün ödülü: kocaman bir gülümseme. 💗","Bugünün ödülü: sevdiğin şarkıyı tekrar dinlemek. 🎶","Bugünün ödülü: minik bir kahkaha molası. 😂","Bugünün ödülü: kendine güzel davranmak. 🌸"]),"🎡"));
@@ -1198,7 +1191,6 @@ window.addEventListener("scroll",()=>{const max=document.documentElement.scrollH
 setTrack(0,false);
 })();
 </script>
-
 <!--
 DOSYA YOLLARI — GitHub Pages /docs köküne göredir:
 Müzikler: music/boyle-iyi.m4a, music/inti-ask.m4a, music/ki-sen.m4a, music/ne-farkeder.m4a, music/dunyadan-uzak.m4a
